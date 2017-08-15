@@ -1,1 +1,6 @@
-TO BE DONE
+- [General](https://github.com/TagnumElite/pyffi/wiki)
+- [Contributing](https://github.com/TagnumElite/pyffi/wiki/Contributing)
+    - [AddingFormats](https://github.com/TagnumElite/pyffi/wiki/AddingFormats)
+    - [ImprovingFormats](https://github.com/TagnumElite/pyffi/wiki/ImprovingFormats)
+- [Installation](https://github.com/TagnumElite/pyffi/wiki/Installation)
+- [Authors](https://github.com/TagnumElite/pyffi/wiki/Authors)
