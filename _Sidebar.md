@@ -4,3 +4,5 @@
     - [ImprovingFormats](https://github.com/TagnumElite/pyffi/wiki/ImprovingFormats)
 - [Installation](https://github.com/TagnumElite/pyffi/wiki/Installation)
 - [Authors](https://github.com/TagnumElite/pyffi/wiki/Authors)
+- [Credit](https://github.com/TagnumElite/pyffi/wiki/Credit)
+- [Development](https://github.com/TagnumElite/pyffi/wiki/Development)
